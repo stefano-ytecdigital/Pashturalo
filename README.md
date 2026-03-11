@@ -15,7 +15,7 @@ Agents are installed to `.claude/agents/` where Claude Code discovers them autom
 
 In Claude Code:
 ```
-/pashturalo [subject to analyze]
+@pashturalo [subject to analyze]
 ```
 
 ## Sub-Agents

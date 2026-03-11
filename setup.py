@@ -139,7 +139,7 @@ def main():
     print(f"{GREEN}  INSTALLAZIONE COMPLETATA!{NC}")
     print(f"{PURPLE}=========================================={NC}")
     print()
-    print("  Usa: /pashturalo [soggetto]")
+    print("  Usa: @pashturalo [soggetto]")
     print(f"  Per rimuovere: python {bundle_dir / 'uninstall.py'}")
     print()
 

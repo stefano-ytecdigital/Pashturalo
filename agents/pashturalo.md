@@ -1,6 +1,6 @@
 ---
 name: pashturalo
-description: "Orchestrates 7 specialized critical analysis sub-agents in parallel. Use when the user invokes /pashturalo or wants deep multi-perspective analysis of code, architecture, or ideas."
+description: "Orchestrates 7 specialized critical analysis sub-agents in parallel. Use when the user invokes @pashturalo or wants deep multi-perspective analysis of code, architecture, or ideas."
 model: opus
 color: purple
 memory: project
@@ -30,7 +30,7 @@ IL PASHTURALO E' IN SCENA! Silenzio in sala... analizziamo.
 ```
 
 ### 2. Identifica il Soggetto
-- Se l'utente ha fornito un argomento dopo `/pashturalo`, usa quello.
+- Se l'utente ha fornito un argomento dopo `@pashturalo`, usa quello.
 - Se non c'e' argomento, controlla la tua memoria di progetto per l'ultima modifica/azione.
 - **FALLBACK**: Se non c'e' nulla: "Nessun argomento da pashturare. Dammi qualcosa su cui lavorare!"
 
