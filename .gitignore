@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude Code local settings (NOT .claude/agents/ - those are the agent files)
+.claude/settings.local.json
+
+# Pashturalo runtime (created by setup.py in target projects)
+.pashturalo/sessions/
+
+# OS
+.DS_Store
+Thumbs.db
